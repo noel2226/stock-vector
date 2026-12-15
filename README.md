@@ -1,17 +1,5 @@
 # StockVector
 
-# StockVector
-
-
----
-
-## Tips for making it read as personal practice
-
-If you want it to feel more clearly like a personal project, you can also:
-
-- **Add a "Purpose" line** instead of the blockquote: `Personal practice project — built to learn PCA on financial data.`
-- **Add an "About this project" section** after the intro:
-  ```markdown
   ## About this project
   This is a personal practice project. I wrote it to explore PCA on stock returns and to practice structuring a Python CLI project. Feedback and suggestions are welcome, but it is not maintained as a production tool.
 
